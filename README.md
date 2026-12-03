@@ -296,7 +296,7 @@ living.
 - **Commercial / embedded use** - the [BUSL-1.1 license](LICENSE) lets you use
   mcp-xray for any internal purpose, including production. **Embedding it in a
   commercial product, or offering it as part of a paid service, needs a
-  commercial license** - reach us via [ralforion.com](https://ralforion.com).
+  commercial license** - write to licensing@ralforion.com.
 
 ## License
 
@@ -311,14 +311,14 @@ By contributing to this project, you agree to the [Contributor License Agreement
 
 The runtime dependency is PyYAML; the `api`, `openai` and `live` extras add the
 Anthropic, OpenAI and MCP client libraries and their own dependencies. Across
-that closure everything is permissive — MIT, BSD, Apache-2.0, ISC, PSF-2.0 —
+that closure everything is permissive (MIT, BSD, Apache-2.0, ISC, PSF-2.0),
 with two MPL-2.0 exceptions, `certifi` and `tqdm`, both reached through the
 extras.
 
-There is no `THIRD-PARTY-NOTICES.md` here, and that is deliberate rather than an
+There is no `THIRD_PARTY_NOTICES.md` here, and that is deliberate rather than an
 omission. The attribution clauses in those licences attach when you *distribute*
 the software, and mcp-xray distributes none of it: it publishes a wheel, and a
-wheel that declares a dependency hands over no copy of it — pip fetches each one
+wheel that declares a dependency hands over no copy of it: pip fetches each one
 from PyPI onto your machine, under terms between you and its authors. A notice
 file would be several thousand lines of licence text nobody is owed, rewritten
 on every dependency bump.
@@ -330,7 +330,7 @@ decision somebody records rather than something that arrives with a Dependabot
 bump. Run it without `--check` to write the full picture out locally; the result
 is gitignored.
 
-If mcp-xray ever ships a container image, this stops being true — set
+If mcp-xray ever ships a container image, this stops being true: set
 `PUBLISHES_IMAGE` and `COMMIT_NOTICE` in that script and the same code produces
 the notice that would then be owed.
 
