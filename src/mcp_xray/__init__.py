@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """mcp-xray -- one field instrument for MCP server reviews.
 
 Many sensors, one voice. Wrapped tools contribute measurements only; the

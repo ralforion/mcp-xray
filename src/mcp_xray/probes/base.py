@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """The probe contract (PLAN S6) -- load-bearing.
 
 Every sensor implements one interface and emits one shape. ``requires()``

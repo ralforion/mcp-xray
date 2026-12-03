@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """The normalized currency of the whole tool.
 
 Every probe -- wrapped or owned -- emits a list of these. ``measurement``

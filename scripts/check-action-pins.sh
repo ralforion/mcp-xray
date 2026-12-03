@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
+
+# SPDX-FileCopyrightText: RALFORION d.o.o.
 #
+# SPDX-License-Identifier: BUSL-1.1
+
 # Verify that every third-party Action used by the workflows is pinned to an
 # immutable commit SHA, comes from an owner we trust, and carries a version
 # comment that really does name the release that SHA was cut from.

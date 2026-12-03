@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Shared subprocess-adapter machinery for wrapped token-tax sensors.
 
 Adapters shell out to an external tool, parse its *structured* output, and emit

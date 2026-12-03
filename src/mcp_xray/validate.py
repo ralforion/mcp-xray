@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Validation loop (PLAN S10.5): propose-don't-assert in practice.
 
 Synthesize/load the merged surface, re-run the M3 selection harness before and

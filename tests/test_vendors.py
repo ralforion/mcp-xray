@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Vendor routing: model -> tokenizer / chat client / pricing (option B)."""
 
 import pytest

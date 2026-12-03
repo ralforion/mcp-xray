@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Vendor-agnostic chat client for the behavioral probe (PLAN S9, option B).
 
 The noise probe needs exactly one capability: "given these tools and a prompt,

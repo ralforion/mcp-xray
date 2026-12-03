@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Model-id -> vendor routing.
 
 One place that maps a ``--model`` string to the vendor whose tokenizer, chat

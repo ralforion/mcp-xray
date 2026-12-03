@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Phase-aware surfaces (PLAN S10.4 / S15 v0.4): some servers swap their tool
 list by journey phase rather than exposing one static surface.
 

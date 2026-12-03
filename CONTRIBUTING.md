@@ -29,8 +29,12 @@ need an `ANTHROPIC_API_KEY` (or `OPENAI_API_KEY` for gpt/o-series); copy
 ```bash
 pytest            # the whole offline suite must stay green
 ruff check src tests
+reuse lint        # every file states its license (installed by the lint extra)
 ```
 
+- **New code files need the SPDX header.** Add it with
+  `reuse annotate --copyright "RALFORION d.o.o." --license BUSL-1.1 --exclude-year <file>`.
+  Data, fixtures and docs carry no header; `REUSE.toml` covers them.
 - **Keep the offline path keyless.** Anything that needs a key must degrade to a
   flagged ESTIMATE or a "not measured" result, never a hard failure.
 - **Measurements vs. interpretation.** Wrapped/added sensors contribute

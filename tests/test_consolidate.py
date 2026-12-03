@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 from mcp_xray.counting import OfflineCounter
 from mcp_xray.inventory import Tool
 from mcp_xray.probes.base import RunContext

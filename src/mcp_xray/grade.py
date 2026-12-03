@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Grading -- the single voice (PLAN S11). The ONLY place interpretation
 happens.
 

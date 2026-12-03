@@ -80,6 +80,12 @@ jobs:
           fi
           "$RUNNER_TEMP/smoke/bin/mcp-xray" --help > /dev/null
 
+      # PyPI shows the license from this one metadata line (PEP 639). A
+      # packaging change that drops it would publish a wheel with no license.
+      - name: Wheel declares its license
+        run: |
+          python -c 'import sys, zipfile; w = zipfile.ZipFile(sys.argv[1]); m = next(n for n in w.namelist() if n.endswith(".dist-info/METADATA")); sys.exit(0 if "License-Expression: BUSL-1.1" in w.read(m).decode().splitlines() else "wheel METADATA has no License-Expression: BUSL-1.1")' dist/*.whl
+
       # `always` refuses to fall back to a token, so a misconfigured trusted
       # publisher fails loudly here instead of prompting for credentials.
       - name: Publish to PyPI

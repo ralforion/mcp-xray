@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """OWNED probe -- behavioral noise (M3, LLM, optional). PLAN S9.
 
 The credible part of the review. Three modes, in priority order:

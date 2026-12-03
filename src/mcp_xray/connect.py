@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Transports: collapse any source into a normalized Inventory.
 
 v0.1 ships the two offline-friendly paths -- ``tools-json`` dump and
