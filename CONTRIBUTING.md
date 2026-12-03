@@ -8,7 +8,13 @@ set up, the bar for a change, and the legal basics.
 By submitting a contribution (pull request, patch, or otherwise) you agree to the
 [Contributor License Agreement](CLA.md). In short: you grant RALFORION d.o.o. the
 rights to use and relicense your contribution, and you confirm the work is yours
-to give. No separate signing step is required - opening a PR signals agreement.
+to give.
+
+Pull requests are also signed explicitly. On your first pull request the CLA
+Assistant bot posts a comment with a link; you sign once with your GitHub
+account, and the signature covers your later pull requests until the CLA text
+changes. A pull request can be merged only after its author has signed.
+Dependabot's pull requests are exempt.
 
 ## Development setup
 

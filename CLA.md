@@ -38,7 +38,9 @@ You understand that the decision to include your Contribution in any product or 
 
 ## How to Sign
 
-By submitting a pull request or other Contribution to this project, you indicate your agreement to this CLA. For significant contributions, we may ask you to explicitly confirm your agreement.
+By submitting a pull request or other Contribution to this project, you indicate your agreement to this CLA.
+
+For pull requests you also sign it explicitly: the CLA Assistant bot comments on your first pull request with a link, and you sign with your GitHub account. A pull request can be merged only after its author has signed. For significant contributions made any other way, we may ask you to explicitly confirm your agreement.
 
 ---
 
