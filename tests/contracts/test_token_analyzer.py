@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Contract test: frozen token-analyzer sample -> expected Finding shape."""
 
 from pathlib import Path

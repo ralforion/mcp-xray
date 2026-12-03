@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Pricing resolution + opt-in live refresh (with built-in fallback)."""
 
 from pathlib import Path

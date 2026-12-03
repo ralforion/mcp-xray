@@ -120,6 +120,11 @@ Auth headers for live http/sse: repeatable `--header "Name: value"`, or the
   BUSL-1.1 is the SPDX identifier for the Business Source License. Never write
   BSL: BSL-1.0 is the Boost Software License, a permissive licence and close to
   the opposite of this one, and BSL-1.1 is not an SPDX identifier at all.
+- Every `.py` and `.sh` file starts with the SPDX header
+  (`reuse annotate --copyright "RALFORION d.o.o." --license BUSL-1.1 --exclude-year <file>`);
+  data, fixtures and docs are covered by `REUSE.toml` and must not get one (the
+  contract fixtures are frozen). CI runs `reuse lint`, and checks that
+  `LICENSES/BUSL-1.1.txt` is a byte-for-byte copy of `LICENSE`.
 - Lint rules are selected explicitly in `[tool.ruff.lint]`; ruff's defaults are
   not a stable contract. `BLE`/`S110`/`S112` are deliberately unselected because
   probes and transports catch `Exception` on purpose so a sensor degrades to

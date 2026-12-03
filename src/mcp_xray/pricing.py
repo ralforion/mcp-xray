@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Per-model input-token list prices, with an opt-in live refresh.
 
 The context-tax cost illustration prices the tool surface using *input*

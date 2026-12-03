@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """OWNED probe -- capability reduction (M4). PLAN S10. The differentiator.
 
 Two lenses doing different jobs:

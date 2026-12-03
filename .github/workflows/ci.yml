@@ -48,14 +48,22 @@ jobs:
       # The pinned version comes from the `lint` extra in pyproject.toml, so it
       # is stated once and Dependabot can update it. An unpinned install would
       # float to whatever ruff is current and turn CI red on untouched code.
-      - name: Install ruff
+      - name: Install ruff and reuse
         run: pip install -e ".[lint]"
       - name: Ruff check
         run: ruff check src tests
+      # Every file states its license and copyright, in its own SPDX header or
+      # through REUSE.toml. A new code file without a header fails here.
+      - name: REUSE lint
+        run: reuse lint
+      # LICENSES/BUSL-1.1.txt is the filled-in LICENSE, not the bare SPDX text
+      # (which has no Parameters block), so the two must not drift apart.
+      - name: LICENSES/BUSL-1.1.txt is a copy of LICENSE
+        run: cmp LICENSE LICENSES/BUSL-1.1.txt
 
   # Not a notice check: nothing mcp-xray publishes redistributes its
   # dependencies, so no notice file is committed and there is nothing to drift.
-  # This is the licence gate — a dependency whose terms are neither permissive
+  # This is the licence gate: a dependency whose terms are neither permissive
   # nor written up in ACKNOWLEDGED fails here, so taking one on stays a decision
   # somebody records rather than something a version bump carries in.
   #

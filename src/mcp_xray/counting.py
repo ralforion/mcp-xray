@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Token counting -- one interface, two backends (PLAN S13).
 
 - ``api`` (default, authoritative): Anthropic ``messages.count_tokens`` -- the

@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 from contextlib import asynccontextmanager
 from types import SimpleNamespace
 from typing import ClassVar

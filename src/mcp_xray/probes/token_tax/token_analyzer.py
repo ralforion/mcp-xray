@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """token-analyzer-mcp adapter (v0.2). Consume per-tool overhead breakdown;
 discard prose (PLAN S7).
 

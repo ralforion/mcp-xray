@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Report / deliverable (PLAN S12). Emits both report.json (versioned,
 fingerprinted, for drift) and report.md (the client artifact). Every
 recommendation traces to a Finding. One voice throughout, with a methodology &

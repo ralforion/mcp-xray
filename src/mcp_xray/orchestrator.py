@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """The orchestrator (PLAN S4): build a RunContext, discover probes, run those
 that can run, collect normalized Findings, and record skips with reasons.
 

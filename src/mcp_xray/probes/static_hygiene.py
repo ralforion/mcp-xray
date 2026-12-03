@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """OWNED probe -- static hygiene (authoritative). PLAN S8.
 
 Zero-config, no LLM, the trustworthy core:

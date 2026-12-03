@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: RALFORION d.o.o.
+#
+# SPDX-License-Identifier: BUSL-1.1
+
 """Contract test: a frozen mcp-checkup sample must parse to the expected
 Finding shape. A silent upstream format change fails here, not at a client."""
 
