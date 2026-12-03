@@ -5,14 +5,30 @@ Parameters
 Licensor:             RALFORION d.o.o.
 Licensed Work:        mcp-xray, all versions
                       The Licensed Work is (c) 2026 RALFORION d.o.o.
-Additional Use Grant: You may use the Licensed Work for any purpose,
-                      including production use, PROVIDED THAT you may
-                      not embed mcp-xray in a commercial product or
-                      provide it as part of a commercial service
-                      without purchasing a commercial license from
-                      the Licensor. Contact licensing@ralforion.com
-                      for commercial licensing inquiries.
-Change Date:          2030-03-16
+Additional Use Grant: You may make production use of the Licensed Work,
+                      provided that your production use does not
+                      include, without a commercial license from the
+                      Licensor:
+                      (a) embedding, bundling or redistributing the
+                          Licensed Work, in whole or in part, as part
+                          of a commercial product (including as a
+                          library, container image, plugin or
+                          component); or
+                      (b) offering the Licensed Work, or its
+                          functionality, to third parties as part of
+                          a commercial hosted, managed or SaaS
+                          service.
+                      Production use within your own organization,
+                      including by for-profit companies, does not
+                      require a commercial license. This Additional
+                      Use Grant only adds production use: it does not
+                      limit the rights this License grants to copy,
+                      modify, create derivative works, redistribute,
+                      and make non-production use of the Licensed
+                      Work. Contact licensing@ralforion.com for
+                      commercial licensing.
+Change Date:          Four years from the date the Licensed Work version
+                      is first publicly released.
 Change License:       Apache License, Version 2.0
 
 -----------------------------------------------------------------------------
