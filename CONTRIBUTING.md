@@ -10,11 +10,14 @@ By submitting a contribution (pull request, patch, or otherwise) you agree to th
 rights to use and relicense your contribution, and you confirm the work is yours
 to give.
 
-Pull requests are also signed explicitly. On your first pull request the CLA
-Assistant bot posts a comment with a link; you sign once with your GitHub
-account, and the signature covers your later pull requests until the CLA text
-changes. A pull request can be merged only after its author has signed.
-Dependabot's pull requests are exempt.
+Pull requests are also signed explicitly. The CLA Assistant bot identifies the
+contributors from a pull request's commits, not only whoever opened it, and
+posts one comment listing those who have not signed yet, with a link to sign.
+Each signs once with their GitHub account, which covers their later pull
+requests until the CLA text changes. A pull request can be merged only when the
+CLA check passes, that is, when every contributor the bot identifies has signed.
+Commit with an email address linked to your GitHub account, or the bot cannot
+match the commit to you. Dependabot is exempt.
 
 ## Development setup
 

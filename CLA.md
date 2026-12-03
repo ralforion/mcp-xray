@@ -40,7 +40,7 @@ You understand that the decision to include your Contribution in any product or 
 
 By submitting a pull request or other Contribution to this project, you indicate your agreement to this CLA.
 
-For pull requests you also sign it explicitly: the CLA Assistant bot comments on your first pull request with a link, and you sign with your GitHub account. A pull request can be merged only after its author has signed. For significant contributions made any other way, we may ask you to explicitly confirm your agreement.
+For pull requests you also sign it explicitly. The CLA Assistant bot identifies the contributors from a pull request's commits, not only whoever opened it, and posts one comment listing those who have not signed yet, with a link to sign; each signs with their GitHub account. A pull request can be merged only when the CLA check passes, that is, when every contributor the bot identifies has signed. For significant contributions made any other way, we may ask you to explicitly confirm your agreement.
 
 ---
 
