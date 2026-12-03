@@ -315,7 +315,8 @@ were released with. See [LICENSE](LICENSE) for details.
 
 Commercial licensing: licensing@ralforion.com
 
-By contributing to this project, you agree to the [Contributor License Agreement](CLA.md).
+Contributions require signing our [Contributor License Agreement](CLA.md); see
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ### Third-party dependencies
 
