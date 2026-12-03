@@ -295,15 +295,22 @@ living.
   if your tool surface is large, phase-swapped, or quietly burning context.
 - **Commercial / embedded use** - the [BUSL-1.1 license](LICENSE) lets you use
   mcp-xray for any internal purpose, including production. **Embedding it in a
-  commercial product, or offering it as part of a paid service, needs a
-  commercial license** - write to licensing@ralforion.com.
+  commercial product, or offering it as part of a commercial hosted service,
+  needs a commercial license** - write to licensing@ralforion.com.
 
 ## License
 
 Copyright 2026 [RALFORION d.o.o.](https://ralforion.com)
 
-Licensed under the [Business Source License 1.1](LICENSE). The Licensed Work will convert to Apache License 2.0 on 2030-03-16, the
-Change Date in [LICENSE](LICENSE).
+mcp-xray is licensed under the [Business Source License 1.1](LICENSE)
+(BUSL-1.1). You may use it for free, including in production and inside your
+company. Embedding it in a commercial product or offering it as part of a
+commercial hosted service requires a commercial license from RALFORION.
+Each version converts to Apache-2.0 four years after its release; versions
+1.4.0 to 1.6.0 convert on 2030-03-16, the Change Date in the license they
+were released with. See [LICENSE](LICENSE) for details.
+
+Commercial licensing: licensing@ralforion.com
 
 By contributing to this project, you agree to the [Contributor License Agreement](CLA.md).
 
@@ -333,8 +340,6 @@ is gitignored.
 If mcp-xray ever ships a container image, this stops being true: set
 `PUBLISHES_IMAGE` and `COMMIT_NOTICE` in that script and the same code produces
 the notice that would then be owed.
-
-For commercial licensing inquiries, contact: licensing@ralforion.com
 
 ---
 
