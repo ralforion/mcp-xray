@@ -294,16 +294,26 @@ living.
   hand back a prioritised remediation plan (not just a score). Good first step
   if your tool surface is large, phase-swapped, or quietly burning context.
 - **Commercial / embedded use** - the [BUSL-1.1 license](LICENSE) lets you use
-  mcp-xray for any internal purpose, including production. **Embedding it in a
-  commercial product, or offering it as part of a paid service, needs a
-  commercial license** - write to licensing@ralforion.com.
+  mcp-xray for any internal purpose, including production. **In production,
+  embedding it in a commercial product or offering it as part of a commercial
+  hosted service needs a commercial license** - write to
+  licensing@ralforion.com.
 
 ## License
 
 Copyright 2026 [RALFORION d.o.o.](https://ralforion.com)
 
-Licensed under the [Business Source License 1.1](LICENSE). The Licensed Work will convert to Apache License 2.0 on 2030-03-16, the
-Change Date in [LICENSE](LICENSE).
+mcp-xray is licensed under the [Business Source License 1.1](LICENSE)
+(BUSL-1.1). As with any BUSL license, you may copy, modify and redistribute it
+and make non-production use of it for free. Production use is free as well,
+including inside your company, except that production use that embeds it in
+a commercial product or offers it as part of a commercial hosted service
+requires a commercial license from RALFORION.
+Each version converts to Apache-2.0 four years after its release; versions
+1.4.0 to 1.6.0 convert on 2030-03-16, the Change Date in the license they
+were released with. See [LICENSE](LICENSE) for details.
+
+Commercial licensing: licensing@ralforion.com
 
 Contributions require signing our [Contributor License Agreement](CLA.md); see
 [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -334,8 +344,6 @@ is gitignored.
 If mcp-xray ever ships a container image, this stops being true: set
 `PUBLISHES_IMAGE` and `COMMIT_NOTICE` in that script and the same code produces
 the notice that would then be owed.
-
-For commercial licensing inquiries, contact: licensing@ralforion.com
 
 ---
 
