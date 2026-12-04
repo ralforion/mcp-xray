@@ -294,9 +294,9 @@ living.
   hand back a prioritised remediation plan (not just a score). Good first step
   if your tool surface is large, phase-swapped, or quietly burning context.
 - **Commercial use** - the [BUSL-1.1 license](LICENSE) lets you use mcp-xray
-  for free, including in production and inside your company. **Providing it to
-  others as part of a commercial product or service, including running it
-  behind the scenes, requires a commercial license** - write to
+  for free, including in production and inside your company. **Using it in
+  production as part of a commercial product or service for others, including
+  running it behind the scenes, requires a commercial license** - write to
   licensing@ralforion.com. Deliverables you make with it, and services that
   help a client run it themselves, stay free.
 
@@ -307,7 +307,7 @@ Copyright 2026 [RALFORION d.o.o.](https://ralforion.com)
 mcp-xray is licensed under the [Business Source License 1.1](LICENSE)
 (BUSL-1.1).
 You may use it for free, including in production and inside your company.
-Providing it to others as part of a commercial product or service, including running it behind the scenes, requires a commercial license from RALFORION.
+Using it in production as part of a commercial product or service for others, including running it behind the scenes, requires a commercial license from RALFORION.
 Deliverables you make with it, and services that help a client run it themselves, stay free.
 Each version converts to Apache-2.0 four years after its release; versions
 1.4.0 to 1.6.0 convert on 2030-03-16, the Change Date in the license they
