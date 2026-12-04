@@ -317,6 +317,8 @@ Each version converts to Apache-2.0 four years after its release; versions
 1.4.0 to 1.6.0 convert on 2030-03-16, the Change Date in the license they
 were released with. See [LICENSE](LICENSE) for details.
 
+The [licensing FAQ](https://ralforion.com/licensing.html) explains with examples what needs a commercial license, and the [trademark policy](https://ralforion.com/trademarks.html) how the OrionBelt and RALFORION names and logos may be used.
+
 Commercial licensing: licensing@ralforion.com
 
 Contributions require signing our [Contributor License Agreement](CLA.md); see
