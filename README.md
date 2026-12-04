@@ -297,8 +297,11 @@ living.
   for free, including in production and inside your company. **Using it in
   production as part of a commercial product or service for others, including
   running it behind the scenes, requires a commercial license** - write to
-  licensing@ralforion.com. Deliverables you make with it, and services that
-  help a client run it themselves, stay free.
+  licensing@ralforion.com. Deliverables you make with it, such as audit
+  reports, stay free when mcp-xray itself is not part of the delivery and the
+  recipients do not use it themselves, for example by submitting their own
+  servers or tool dumps for it to audit. Services that help a client run it
+  themselves stay free as well.
 
 ## License
 
@@ -308,7 +311,8 @@ mcp-xray is licensed under the [Business Source License 1.1](LICENSE)
 (BUSL-1.1).
 You may use it for free, including in production and inside your company.
 Using it in production as part of a commercial product or service for others, including running it behind the scenes, requires a commercial license from RALFORION.
-Deliverables you make with it, and services that help a client run it themselves, stay free.
+Deliverables you make with it, such as audit reports, stay free when mcp-xray itself is not part of the delivery and the recipients do not use it themselves, for example by submitting their own servers or tool dumps for it to audit.
+Services that help a client run it themselves stay free as well.
 Each version converts to Apache-2.0 four years after its release; versions
 1.4.0 to 1.6.0 convert on 2030-03-16, the Change Date in the license they
 were released with. See [LICENSE](LICENSE) for details.
