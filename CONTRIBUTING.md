@@ -14,10 +14,15 @@ Pull requests are also signed explicitly. The CLA Assistant bot identifies the
 contributors from a pull request's commits, not only whoever opened it, and
 posts one comment listing those who have not signed yet, with a link to sign.
 Each signs once with their GitHub account, which covers their later pull
-requests until the CLA text changes. A pull request can be merged only when the
-CLA check passes, that is, when every contributor the bot identifies has signed.
-Commit with an email address linked to your GitHub account, or the bot cannot
-match the commit to you. Dependabot is exempt.
+requests to mcp-xray and all OrionBelt repositories until the CLA text changes.
+A pull request can be merged only when the CLA check passes, that is, when
+every contributor the bot identifies has signed. Commit with an email address
+linked to your GitHub account, or the bot cannot match the commit to you.
+Dependabot is exempt.
+
+A contribution made outside a pull request, such as a patch in an issue or by
+email, is taken only after you have signed through CLA Assistant or confirmed
+the CLA in writing.
 
 ## Development setup
 
