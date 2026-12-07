@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/ralforion/mcp-xray/actions/workflows/ci.yml"><img src="https://github.com/ralforion/mcp-xray/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/ralforion/mcp-xray/releases/tag/v1.6.0"><img src="https://img.shields.io/badge/version-1.6.0-blue" alt="version"></a>
+  <a href="https://github.com/ralforion/mcp-xray/releases/tag/v1.7.0"><img src="https://img.shields.io/badge/version-1.7.0-blue" alt="version"></a>
   <a href="https://github.com/ralforion/mcp-xray/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-BUSL--1.1-orange.svg" alt="License: BUSL-1.1"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.11+-blue.svg" alt="Python 3.11+"></a>
 </p>
@@ -261,10 +261,12 @@ with an OIDC error and nothing is uploaded.
 
 ## Status
 
-**v1.6.0 - production instrument.** Everything through the behavioral harness is
-shipped. 1.6.0 runs the behavioral probe on models that reject forced tool choice
-(Claude Opus 5.5, Sonnet 5.5, Fable 5.1), and reports Selection Robustness as
-"not measured" when no selection sample succeeded instead of scoring it 100:
+**v1.7.0 - production instrument.** Everything through the behavioral harness is
+shipped. 1.7.0 releases the revised license terms (see [License](#license)) and
+changes no code. Since 1.6.0 the behavioral probe runs on models that reject
+forced tool choice (Claude Opus 5.5, Sonnet 5.5, Fable 5.1), and Selection
+Robustness is reported as "not measured" when no selection sample succeeded
+instead of scoring it 100:
 
 - **Offline core** - static hygiene (authoritative tokens + smells), consolidation
   (merge/resource candidates, JIT framing), grading, and rendered report. Keyless,
