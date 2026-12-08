@@ -55,7 +55,7 @@ all = ["anthropic>=0.40", "openai>=1.40", "tiktoken>=0.7", "mcp>=2.0"]
 # is built `FROM fsfe/reuse:6`, a tag that moves under a pinned SHA. The
 # charset-normalizer extra is required: without an encoding-detection module,
 # reuse 6 fails on import.
-lint = ["ruff==0.17.6", "reuse[charset-normalizer]==6.2.0"]
+lint = ["ruff==0.17.6", "reuse[charset-normalizer]==6.3.0"]
 # `packaging` is here for scripts/third_party_notices.py, which evaluates
 # dependency markers with it. Declared and locked rather than pip-installed in
 # a CI step: the venv uv builds has no pip, and an unpinned install in a `run:`
