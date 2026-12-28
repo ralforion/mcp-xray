@@ -470,13 +470,53 @@ def marker_applies(marker: str | None) -> bool:
     return any(parsed.evaluate(environment=env) for env in PUBLISH_ENVIRONMENTS)
 
 
+def select_locked(lock: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """Index uv.lock by normalised name, resolving forked packages.
+
+    When a resolution forks, uv.lock lists a package once per fork, each entry
+    carrying the `resolution-markers` it applies to. Only the entry for an
+    environment we publish for may be credited. Two such entries mean no single
+    installed environment can vouch for both, so that is refused, not guessed at.
+    """
+    entries: dict[str, list[dict[str, Any]]] = {}
+    for package in lock["package"]:
+        entries.setdefault(normalize(package["name"]), []).append(package)
+
+    selected: dict[str, dict[str, Any]] = {}
+    for name, candidates in entries.items():
+        if len(candidates) > 1:
+            # Evaluated directly, not through marker_applies(), which
+            # marker_excluded() replaces with a constant.
+            applicable = [
+                p
+                for p in candidates
+                if not p.get("resolution-markers")
+                or any(
+                    Marker(m).evaluate(environment=env)
+                    for m in p["resolution-markers"]
+                    for env in PUBLISH_ENVIRONMENTS
+                )
+            ]
+            if len(applicable) > 1:
+                versions = ", ".join(str(p.get("version")) for p in applicable)
+                raise SystemExit(
+                    f"error: uv.lock pins {name} at several versions ({versions}) across "
+                    f"the supported Pythons. One environment cannot verify them all."
+                )
+            # None applies: reachable only outside the published environments.
+            selected[name] = (applicable or candidates)[0]
+        else:
+            selected[name] = candidates[0]
+    return selected
+
+
 def distributed_closure(lock: dict[str, Any], extras: Sequence[str]) -> dict[str, str]:
     """Walk uv.lock from the root package to every dependency we redistribute.
 
     Returns {normalised name: version}. Extras are followed as their own edges so
     `fonttools[woff]` pulls brotli while a plain `fonttools` would not.
     """
-    packages = {normalize(p["name"]): p for p in lock["package"]}
+    packages = select_locked(lock)
     found: dict[str, str] = {}
     seen: set[tuple[str, tuple[str, ...]]] = set()
 
